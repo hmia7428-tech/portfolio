@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার প্রফেশনাল পোর্টফোলিও</title>
+    <style>
+        /* পুরো পেজের বেসিক সেটআপ */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #0f172a; /* মডার্ন ডার্ক ব্যাকগ্রাউন্ড */
+            color: #ffffff;
+        }
+
+        /* মেনু বার বা নেভিগেশন বার ডিজাইন */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1e293b;
+            padding: 15px 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #38bdf8; /* স্কাই ব্লু কালার */
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        /* মাউস বা আঙুল দিলে কালার চেঞ্জ হবে */
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        /* হিরো সেকশন ডিজাইন */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 70vh; /* স্ক্রিনের ৭০% জায়গা জুড়ে থাকবে */
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .hero h1 span {
+            color: #38bdf8; /* নামের অংশটুকু স্কাই ব্লু হবে */
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #94a3b8;
+            max-width: 600px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        /* প্রফেশনাল গ্লোয়িং বাটন */
+        .cta-btn {
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        /* বাটনে ক্লিক বা টাচ করলে যা ঘটবে */
+        .cta-btn:hover {
+            background-color: #0ea5e9;
+            transform: translateY(-3px); /* সামান্য ওপরে উঠবে */
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6);
+        }
+
+        /* সার্ভিস সেকশন ডিজাইন */
+        .services-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 60px 20px;
+            background-color: #1e293b; /* হালকা ডার্ক ব্যাকগ্রাউন্ড */
+        }
+
+        /* সুন্দর চারকোনা কার্ড ডিজাইন */
+        .card {
+            background-color: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+            width: 280px;
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* কার্ডের ওপর আঙুল দিলে যা ঘটবে */
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8; /* বর্ডার কালার স্কাই ব্লু হবে */
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* ফুটার বা নিচের কালো সেকশন ডিজাইন */
+        footer {
+            background-color: #0f172a;
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 14px;
+            border-top: 1px solid #1e293b;
+        }
+        
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* মোবাইল স্ক্রিনের জন্য বিশেষ ডিজাইন */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+                padding: 15px;
+            }
+            .nav-links {
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .hero p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- মেনু বার শুরু -->
+    <nav class="navbar">
+        <div class="logo">Sahariar</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="gaming.html">Gaming</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    <!-- মেনু বার শেষ -->
+
+    <!-- হিরো সেকশন শুরু -->
+    <section class="hero">
+        <h1>হাই, আমি <span>Sahariar Hasan</span></h1>
+        <p>আমি একজন প্রফেশনাল ওয়েব ডিজাইনার এবং কনটেন্ট ক্রিয়েটর। আমি মডার্ন, রেসপনসিভ এবং আকর্ষণীয় ওয়েবসাইট ডিজাইন করি যা পরবর্তীতে যেকোনো অ্যাপে রূপান্তর করা সম্ভব।</p>
+        <a href="#" class="cta-btn">আমার কাজের পোর্টফোলিও</a>
+    </section>
+    <!-- হিরো সেকশন শেষ -->
+
+    <!-- সার্ভিস কার্ড সেকশন শুরু -->
+    <section class="services-container">
+        <!-- প্রথম কার্ড -->
+        <div class="card">
+            <h3>Web UI Design</h3>
+            <p>মডার্ন এবং প্রিমিয়াম কোয়ালিটির ওয়েবসাইট লেআউট তৈরি করা, যা দেখতে চমৎকার এবং আকর্ষণীয় হয়।</p>
+        </div>
+
+        <!-- দ্বিতীয় কার্ড -->
+        <div class="card">
+            <h3>App Templates</h3>
+            <p>এমনভাবে কোডিং ডিজাইন করা যা খুব সহজে যেকোনো অ্যান্ড্রয়েড বা আইওএস অ্যাপে কনভার্ট করা যায়।</p>
+        </div>
+
+        <!-- তৃতীয় কার্ড -->
+        <a href="gaming.html" style="text-decoration: none; color: inherit;">
+            <div class="card">
+                <h3>Gaming Layouts</h3>
+                <p>গেমিং পেজ বা চ্যানেলের জন্য কাস্টম ডার্ক থিম এবং রেসপনসিভ ইউজার ইন্টারফেস ডিজাইন।</p>
+            </div>
+        </a>
+    </section>
+    <!-- সার্ভিস কার্ড সেকশন শেষ -->
+
+    <!-- ফুটার সেকশন শুরু -->
+    <footer>
+        <p>© 2026 Designed by <a href="#">Sahariar Hasan</a>. All Rights Reserved.</p>
+    </footer>
+    <!-- ফুটার সেকশন শেষ -->
+    
+</body>
+</html>
